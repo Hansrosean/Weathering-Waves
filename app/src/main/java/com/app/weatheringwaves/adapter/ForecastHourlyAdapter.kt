@@ -56,7 +56,7 @@ class ForecastHourlyAdapter(
         // time
         val inputDateFormat = SimpleDateFormat("yyyy-MM-dd HH:mm", Locale.getDefault())
         val outputDateFormat = SimpleDateFormat("HH:mm", Locale.getDefault())
-        val getCurrentTime = getForecastList.time.toString()
+        val getCurrentTime = getForecastList.time
         val inputCurrentTime = inputDateFormat.parse(getCurrentTime)
         val outputCurrentTime = outputDateFormat.format(inputCurrentTime!!)
         holder.tvForecastHourlyCurrentTime.text = outputCurrentTime

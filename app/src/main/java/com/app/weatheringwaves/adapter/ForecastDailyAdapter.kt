@@ -51,7 +51,7 @@ class ForecastDailyAdapter(
         // day name
         val inputDateFormat = SimpleDateFormat("yyyy-MM-dd", Locale.getDefault())
         val outputDateFormat = SimpleDateFormat("EEE", Locale.getDefault())
-        val getDayName = getDailyForecastList.date.toString()
+        val getDayName = getDailyForecastList.date
         val inputDate = inputDateFormat.parse(getDayName)
         val outputDate = outputDateFormat.format(inputDate!!)
         holder.tvDayNameForecastDaily.text = outputDate
